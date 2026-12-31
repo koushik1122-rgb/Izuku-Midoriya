@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.imgur.com/Mmo26FF.jpeg" alt="Hinata Bot Banner" width="100%">
+  <img src="https://i.imgur.com/Mmo26FF.jpeg" alt=" —̲𝑵𝒐.1-𝐍𝐎𝐈𝐑'𝐋𝐋𝐄 𝐂𝐋𝐔𝐁 (𝑭𝒐𝒓 𝑻𝒆𝒙𝒕)☠️✨" width="100%">
 </p>
 
 <h1 align="center">
@@ -27,7 +27,7 @@
 
 ---
 
-> **Hinata Bot V3** is a free, open-source **Facebook Messenger bot** powered by Node.js 26.x. It supports **AI auto-reply**, **SimSimi integration**, multi-language responses, and is easy to deploy from a mobile phone. Whether you are searching for a **Facebook bot**, **Messenger chatbot**, **auto reply bot**, or **Hinata Bot** — this is the project for you.
+> **—̲𝑵𝒐.1-𝐍𝐎𝐈𝐑'𝐋𝐋𝐄 𝐂𝐋𝐔𝐁 (𝑭𝒐𝒓 𝑻𝒆𝒙𝒕)☠️✨ V3** is a free, open-source **Facebook Messenger bot** powered by Node.js 26.x. It supports **AI auto-reply**, **koushik integration**, multi-language responses, and is easy to deploy from a mobile phone. Whether you are searching for a **Facebook bot**, **Messenger chatbot**, **auto reply bot**, or **—̲𝑵𝒐.1-𝐍𝐎𝐈𝐑'𝐋𝐋𝐄 𝐂𝐋𝐔𝐁 (𝑭𝒐𝒓 𝑻𝒆𝒙𝒕)☠️✨** — this is the project for you.
 
 ---
 
